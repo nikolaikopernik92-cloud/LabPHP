@@ -1,0 +1,11 @@
+{
+    "name": "student/lab14-books-api",
+    "description": "Lab 14: JSON API for books (variant 2)",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo": "*",
+        "ext-mbstring": "*",
+        "ext-curl": "*"
+    },
+    "autoload": { "psr-4": { "App\\": "src/" } }
+}
